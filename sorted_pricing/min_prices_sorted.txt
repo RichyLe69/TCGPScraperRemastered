@@ -23748,3 +23748,168 @@ max_rarity_binder - 2026-11-22
 |                   Dark Magician DDS                   |   0   |
 |                          test                         |   0   |
 +-------------------------------------------------------+-------+
+max_rarity_binder - 2026-12-01
++-------------------------------------------------------+-------+
+|                          Card                         | Price |
++-------------------------------------------------------+-------+
+|              Black Rose Dragon Ghost 1st              |  2899 |
+|               Stardust Dragon Ghost 1st               |  1900 |
+|               Dark Armed Dragon Ultimate              |  1199 |
+|             Dark Magician Girl Secret 1st             |  1094 |
+|          Caius the Shadow Monarch Ultimate TU         |  939  |
+|               Goyo Guardian Ultimate 1st              |  799  |
+|               Zombie Master Ultimate 1st              |  791  |
+|                Foolish Burial Super CP                |  762  |
+|                Judgment Dragon Ultimate               |  749  |
+|                 Book of Moon Super CP                 |  739  |
+|                  Jinzo Secret PSV 1st                 |  724  |
+|              Dark Armed Dragon Secret 1st             |  694  |
+|               Stardust Dragon Ghost Unl               |  607  |
+|           Red Dragon Archfiend Ultimate 1st           |  600  |
+|           Plaguespreader Zombie Ultimate 1st          |  599  |
+|          Brionac Dragon of the Ice Barrier DT         |  550  |
+|                   Metamorphosis CP01                  |  549  |
+|         Breaker the Magical Warrior TP7 super         |  548  |
+|          Brain Control Ultimate 1st 1 EN 1 DE         |  545  |
+|         Lyla Lightsworn Sorceress Ultimate 1st        |  500  |
+|                 Crush Card Virus GLD1                 |  499  |
+|                  Gravekeeper Spy CP03                 |  499  |
+|          Lumina Lightsworn Summoner Super CP          |  499  |
+|                Smashing Ground Super CP               |  462  |
+|                 Dark Paladin 1st Ultra                |  429  |
+|             Ancient Fairy Dragon Ghost 1st            |  424  |
+|              Black Rose Dragon Ghost Unl              |  401  |
+|                 D.D. Crow Ultimate 1st                |  396  |
+|          Red Dragon Archfiend Ultimate 1st LP         |  385  |
+|                    Honest Ghost 1st                   |  384  |
+|               Judgment Dragon Secret 1st              |  374  |
+|                Solemn Judgment MRD 1st                |  374  |
+|                Dark Grepher Secret 1st                |  369  |
+|            Blackwing Armor Master Ulti 1st            |  360  |
+|              Colossal Fighter Ultimate TU             |  349  |
+|               Effect Veiler Ultimate 1st              |  339  |
+|            Lightning Vortex Ultimate 1st FR           |  310  |
+|               Cyber Dragon Ultimate 1st               |  305  |
+|                 Magician of Faith cp2                 |  305  |
+|                   Tragoedia Ultimate                  |  299  |
+|                Goblin Zombie Secret 1st               |  298  |
+|          Thought Ruler Archfiend Ultimate 1st         |  294  |
+|               Lonefire Blossom Super CP               |  285  |
+|        Tour Guide From the Underworld Ultimate        |  283  |
+|              Power Tool Dragon Ghost 1st              |  268  |
+|           Allure of Darkness Ultimate 1st EN          |  262  |
+|                 Debris Dragon Ultimate                |  250  |
+|            Chaos Emperor Dragon Secret 1st            |  249  |
+|                    Maxx C Ultimate                    |  247  |
+| Black Luster Soldier Envoy of the Beginning Ultra 1st |  235  |
+|        Phoenix Wing Wind Blast Ultimate 1st NM        |  229  |
+|         Trishula Dragon of the Ice Barrier DT         |  229  |
+|            Dark Magician of Chaos DMOC 1st            |  225  |
+|                   Dandylion Ultimate                  |  205  |
+|             Shooting Star Dragon Ghost 1st            |  200  |
+|               Darklord Zerato Secret 1st              |  199  |
+|                    Snipe Hunter cp3                   |  199  |
+|              Thunder King Rai Oh Ultimate             |  199  |
+|           Ally of Justice Catastor Ultimate           |  194  |
+|         Celestia Lightsworn Angel Ultimate 1st        |  188  |
+|               Pot of Greed Ultimate 1st               |  188  |
+|           Monster Reincarnation Ultimate 1st          |  178  |
+|             Doomkaiser Dragon Ultimate 1st            |  175  |
+|            Destiny Hero Doom Lord Rare DR04           |  169  |
+|                   Tsukuyomi Ultimate                  |  165  |
+|               Archlord Kristya Unlimited              |  158  |
+|        Phoenix Wing Wind Blast Ultimate 1st LP        |  149  |
+|               Power Tool Dragon Ulti 1st              |  148  |
+|              Solar Recharge Ultimate 1st              |  146  |
+|                     Mezuki Secret                     |  141  |
+|           Ancient Sacred Wyvern Ultimate 1st          |  139  |
+|           Mystical Space Typhoon MST MRL 1st          |  130  |
+|                  Mirror Force MRD 1st                 |  129  |
+|                Trap Dustshoot Super CP                |  129  |
+|     Formula Synchron ULTRA Advent Calendar GERMAN     |  128  |
+|           Demise King of Armageddon UTR 1st           |  123  |
+|                      Ruin UTR 1st                     |  122  |
+|              Tempest Magician Secret 1st              |  122  |
+|            Ehren Lightsworn Monk Secret 1st           |  119  |
+|         Charge of the Light Brigade Secret 1st        |  117  |
+|                 Spirit Reaper Super CP                |  117  |
+|                 Threatening Roar CP07                 |  117  |
+|                      Mist Wurm DT                     |  108  |
+|                 Buster Blade Ultra 1st                |  107  |
+|            Emergency Teleport Ultimate 1st            |  105  |
+|               Torrential Tribute LON 1st              |  103  |
+|              Future Fusion UTR Unlimited              |   94  |
+|                 Mind Crush CP08 Super                 |   93  |
+|             Ancient Fairy Dragon Ghost Unl            |   92  |
+|            Revived King Ha Des Ultimate 1st           |   91  |
+|              Garoth Lightsworn Warrior TU             |   90  |
+|                 Royal Decree DB2 Super                |   89  |
+|                   Sangan Super RP01                   |   89  |
+|              Pot of Avarice Ultimate 1st              |   85  |
+|                 Drill Warrior UTR 1st                 |   83  |
+|                Call of the Haunted 1st                |   79  |
+|                   Dark Hole LOB 1st                   |   78  |
+|              Destiny Hero Dasher UTR 1st              |   75  |
+|         Destiny Hero Diamond Dude Ultimate 1st        |   73  |
+|                  Heavy Storm MRD 1st                  |   72  |
+|          Avenging Knight Parshath Secret 1st          |   69  |
+|               Scrap Dragon Ultimate 1st               |   69  |
+|                   Beckoning Light TU                  |   68  |
+|              Red Nova Dragon Ultimate 1st             |   68  |
+|                 Delinquent Duo MRL 1st                |   67  |
+|               Thunder King Rai-oh Secret              |   67  |
+|                 Tour Guide Secret 1st                 |   67  |
+|                 Night Assailant Super                 |   65  |
+|               Gold Sarcophagus GLD2 2009              |   64  |
+|                    Krebons Super TU                   |   63  |
+|     Return from the Different Dimension DPKB Super    |   60  |
+|             Solemn Judgment MRD Unlimited             |   60  |
+|            Armageddon Knight PTDN 1st Super           |   59  |
+|                  Snatch Steal MRL 1st                 |   59  |
+|                 Doomcaliber Knight TU                 |   54  |
+|                   Maxx C Secret 1st                   |   54  |
+|                   Doom Dozer UTR 1st                  |   53  |
+|                 Pot of Duality Scr 1st                |   53  |
+|                Enemy Controller AST 1st               |   50  |
+|                Card Destruction SDY 1st               |   48  |
+|             Premature Burial Ultra 1st NM             |   46  |
+|             Ring of Destruction Secret 1st            |   46  |
+|                Dimension Fusion IOC 1st               |   40  |
+|              Light End Dragon Secret 1st              |   40  |
+|               Ryko Lightsworn Hunter 1st              |   40  |
+|              Black Winged Dragon Ulti 1st             |   39  |
+|               Destiny Hero Plasma Secret              |   36  |
+|                  Confiscation MRL 1st                 |   34  |
+|               Destiny Hero Malicious 1st              |   34  |
+|                  Armory Arm Ultra 1st                 |   33  |
+|             Giant Trunade - MRL Super 1st             |   30  |
+|                  Magical Android 1st                  |   29  |
+|                Nobleman of Crossout 1st               |   29  |
+|            Machine Duplication Ultimate 1st           |   25  |
+|                Rescue Rabbit Secret 1st               |   24  |
+|                   Arcanite Magician                   |   23  |
+|                Card of Safe Return 1st                |   22  |
+|                 Flamvell Uruquizas DT                 |   22  |
+|                    Dark End Dragon                    |   20  |
+|           Reinforcement of the Army LOD 1st           |   20  |
+|             Royal Oppression Rare LOD 1st             |   19  |
+|                Orient Dragon Secret 1st               |   18  |
+|           Gorz the Emissary of Darkness RP02          |   13  |
+|                Graceful Charity SDP 1st               |   10  |
+|                  T.G. Hyper Librarian                 |   9   |
+|                 Iron Chain Dragon 1st                 |   7   |
+|             Dark Strike Fighter Super 1st             |   4   |
+|              Psychic Lifetrancer Rare 1st             |   4   |
+|             Ally of Justice Catastor DTP1             |   0   |
+|                  Archlord Kristya 1st                 |   0   |
+|                  Battle Fader UTR 1st                 |   0   |
+|               Blue-Eyes White Dragon DDS              |   0   |
+|           Burial from a Different Dimension           |   0   |
+|                Chaos Sorcerer Ultra TU                |   0   |
+|                   Dark Magician DDS                   |   0   |
+|               Glow Up Bulb Ultimate 2 EN              |   0   |
+|               Necro Gardna Ultimate 1st               |   0   |
+|              Solemn Warning Ultimate 1st              |   0   |
+|                   Starlight Road Scr                  |   0   |
+|                          test                         |   0   |
++-------------------------------------------------------+-------+
