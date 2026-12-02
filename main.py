@@ -53,6 +53,9 @@ class Scraper:
         sort_market_prices('sorted_pricing/median_prices.yaml', self.current_list_name)
 
     def output_sorted_prices(self):
+        if not self.file_path[0]:  # Every card in this list failed, so no listing file was written.
+            print('No listing file written for {}; see sorted_pricing/console.txt'.format(self.current_list_name))
+            return
         append_console_to_txt(self.file_path[0])
 
     def get_total_prices(self):

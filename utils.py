@@ -62,46 +62,47 @@ def scrape_website(card_data_yaml, list_name, browser):
     median_price_total = 0
 
     for card in card_data_yaml:
-        condition_edition = card_data_yaml[card]['edition']
-        card_quantity = card_data_yaml[card]['qty']
+        try:  # Safety net: any unexpected error on one card is logged and skipped, never ends the run.
+            condition_edition = card_data_yaml[card]['edition']
+            card_quantity = card_data_yaml[card]['qty']
 
-        url_mod = condition_edition_url_filters(condition_edition)
-        url = '{}{}{}{}{}{}'.format(base_url, card_data_yaml[card]['url'], url_mod[0], url_mod[1], url_mod[2],
-                                    url_mod[3])
-        browser.get(url)
+            url_mod = condition_edition_url_filters(condition_edition)
+            url = '{}{}{}{}{}{}'.format(base_url, card_data_yaml[card]['url'], url_mod[0], url_mod[1], url_mod[2],
+                                        url_mod[3])
+            browser.get(url)
 
-        try:  # If it errors out here, might need to update chrome driver.
-            WebDriverWait(browser, timer).until(
-                EC.presence_of_element_located((By.CLASS_NAME, 'product-details__listings')))
-            time.sleep(6)
-            no_table = False
-        except:
-            output_to_txt_console('Timeout No Results for: {}'.format(card))
-            no_table = True
-        if no_table:
-            continue  # increments to the next element in for loop.
+            try:  # If it errors out here, might need to update chrome driver.
+                WebDriverWait(browser, timer).until(
+                    EC.presence_of_element_located((By.CLASS_NAME, 'product-details__listings')))
+                time.sleep(6)
+                no_table = False
+            except:
+                output_to_txt_console('Timeout No Results for: {}'.format(card))
+                no_table = True
+            if no_table:
+                continue  # increments to the next element in for loop.
 
-        html = browser.page_source
-        soup = BeautifulSoup(html, 'html.parser')
-        for script in soup(['script', 'style']):
-            script.extract()
+            soup = get_listing_soup(browser)
 
-        current_price_point_text = extract_listing_prices(soup, card)
-        data_prices_new = calculate_data_prices(current_price_point_text, card)
+            current_price_point_text = extract_listing_prices(soup, card)
+            data_prices_new = calculate_data_prices(current_price_point_text, card)
 
-        min_price_total += data_prices_new[0] * card_quantity
-        max_price_total += data_prices_new[1] * card_quantity
-        mean_price_total += data_prices_new[2] * card_quantity
-        median_price_total += data_prices_new[3] * card_quantity
-        total_card_quantity += card_quantity
+            min_price_total += data_prices_new[0] * card_quantity
+            max_price_total += data_prices_new[1] * card_quantity
+            mean_price_total += data_prices_new[2] * card_quantity
+            median_price_total += data_prices_new[3] * card_quantity
+            total_card_quantity += card_quantity
 
-        price_yaml_generator(card, data_prices_new[0], 'sorted_pricing/min_prices.yaml')
-        price_yaml_generator(card, data_prices_new[1], 'sorted_pricing/max_prices.yaml')
-        price_yaml_generator(card, data_prices_new[2], 'sorted_pricing/mean_prices.yaml')
-        price_yaml_generator(card, data_prices_new[3], 'sorted_pricing/median_prices.yaml')
+            price_yaml_generator(card, data_prices_new[0], 'sorted_pricing/min_prices.yaml')
+            price_yaml_generator(card, data_prices_new[1], 'sorted_pricing/max_prices.yaml')
+            price_yaml_generator(card, data_prices_new[2], 'sorted_pricing/mean_prices.yaml')
+            price_yaml_generator(card, data_prices_new[3], 'sorted_pricing/median_prices.yaml')
 
-        my_table = create_pretty_table(data_prices_new)
-        file_path = output_to_txt(card, my_table, card_quantity, condition_edition, list_name, data_prices_new[4])
+            my_table = create_pretty_table(data_prices_new)
+            file_path = output_to_txt(card, my_table, card_quantity, condition_edition, list_name, data_prices_new[4])
+        except Exception as e:
+            output_to_txt_console('Error, Skipped:      {} ({}: {})'.format(card, type(e).__name__, e))
+            continue
 
     output_to_txt_console('Sum of Min Listed: ${:,.2f}'.format(min_price_total))
     output_to_txt_console('Sum of Max Listed: ${:,.2f}'.format(max_price_total))
@@ -225,9 +226,36 @@ def get_card_lists(yaml_name):
         return card_lists
 
 
+LISTING_START_MARKERS = ('Clear All', 'Clear Filters')  # 'Clear All' is the original; 'Clear Filters' seen on site 12/2026
+
+
+def find_listing_start_marker(text):
+    for marker in LISTING_START_MARKERS:
+        if marker in text:
+            return marker
+    return None
+
+
+def get_listing_soup(browser, retries=1, wait_seconds=5):
+    # Parse the page; if the listing section marker isn't there yet (slow load / fluke), wait and re-read once.
+    for attempt in range(retries + 1):
+        soup = BeautifulSoup(browser.page_source, 'html.parser')
+        for script in soup(['script', 'style']):
+            script.extract()
+        if find_listing_start_marker(soup.get_text()) or attempt == retries:
+            return soup
+        time.sleep(wait_seconds)
+
+
 def extract_listing_prices(raw_html, card):
     text_only = raw_html.get_text()
-    text_only = text_only.split('Clear All')[1].split('TCGplayer Core Value')[0]  # Last Configurable filter on Left hand side
+    marker = find_listing_start_marker(text_only)
+    if marker is None:
+        output_to_txt_console('No Listing Section:  {}'.format(card))
+        return []
+    if marker != LISTING_START_MARKERS[0]:
+        output_to_txt_console('Fallback "{}" used: {} - double check price'.format(marker, card))
+    text_only = text_only.split(marker, 1)[1].split('TCGplayer Core Value')[0]  # Last Configurable filter on Left hand side
     # Previous = Ship To UNITED STATES
 
     list_extract = []
@@ -386,6 +414,9 @@ def sum_total_quantity(current_quantity, quantity_of_list):
 
 
 def calculate_average_per_list(sums, quantity):
+    if not quantity:
+        print('Total Quantity: 0 - no averages to calculate')
+        return
     min_val = sums[0] / quantity
     max_val = sums[1] / quantity
     mean_val = sums[2] / quantity
