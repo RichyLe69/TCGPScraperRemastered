@@ -49,49 +49,54 @@ def condition_edition_url_filters(condition_edition, language='english', photos=
     return language, edition, condition, list_type
 
 
+NO_PRICES = (0, 0, 0, 0, 0)  # min, max, mean, median, num_listings
+
+
+def scrape_card(browser, card, card_info, timer=10):
+    # Returns (data_prices, problem). problem is None on success, otherwise the console message to log.
+    # data_prices is NO_PRICES when the page loaded but had no usable listings (card still recorded as 0),
+    # and None on timeout / error (card not recorded), matching the original behavior.
+    try:
+        url_mod = condition_edition_url_filters(card_info['edition'])
+        url = '{}{}{}{}{}{}'.format(base_url, card_info['url'], url_mod[0], url_mod[1], url_mod[2], url_mod[3])
+        browser.get(url)
+
+        try:  # If it errors out here, might need to update chrome driver.
+            WebDriverWait(browser, timer).until(
+                EC.presence_of_element_located((By.CLASS_NAME, 'product-details__listings')))
+            time.sleep(6)
+        except Exception:
+            return None, 'Timeout No Results for: {}'.format(card)
+
+        soup = get_listing_soup(browser)
+        if find_listing_start_marker(soup.get_text()) is None:
+            return NO_PRICES, 'No Listing Section:  {}'.format(card)
+
+        current_price_point_text = extract_listing_prices(soup, card)
+        if not current_price_point_text:
+            return NO_PRICES, 'Missing Data for:    {}'.format(card)
+
+        return calculate_data_prices(current_price_point_text, card), None
+    except Exception as e:  # Safety net: any unexpected error on one card is logged and skipped.
+        return None, 'Error, Skipped:      {} ({}: {})'.format(card, type(e).__name__, e)
+
+
 def scrape_website(card_data_yaml, list_name, browser):
     delete_console_txt()
     start = time.time()
     file_path = ''
 
-    timer = 10
     total_card_quantity = 0
     max_price_total = 0
     min_price_total = 0
     mean_price_total = 0
     median_price_total = 0
 
-    for card in card_data_yaml:
-        try:  # Safety net: any unexpected error on one card is logged and skipped, never ends the run.
+    def record_card(card, data_prices_new):
+        nonlocal file_path, total_card_quantity, min_price_total, max_price_total, mean_price_total, median_price_total
+        try:
             condition_edition = card_data_yaml[card]['edition']
             card_quantity = card_data_yaml[card]['qty']
-
-            url_mod = condition_edition_url_filters(condition_edition)
-            url = '{}{}{}{}{}{}'.format(base_url, card_data_yaml[card]['url'], url_mod[0], url_mod[1], url_mod[2],
-                                        url_mod[3])
-            browser.get(url)
-
-            try:  # If it errors out here, might need to update chrome driver.
-                WebDriverWait(browser, timer).until(
-                    EC.presence_of_element_located((By.CLASS_NAME, 'product-details__listings')))
-                time.sleep(6)
-                no_table = False
-            except:
-                output_to_txt_console('Timeout No Results for: {}'.format(card))
-                no_table = True
-            if no_table:
-                continue  # increments to the next element in for loop.
-
-            soup = get_listing_soup(browser)
-
-            current_price_point_text = extract_listing_prices(soup, card)
-            data_prices_new = calculate_data_prices(current_price_point_text, card)
-
-            min_price_total += data_prices_new[0] * card_quantity
-            max_price_total += data_prices_new[1] * card_quantity
-            mean_price_total += data_prices_new[2] * card_quantity
-            median_price_total += data_prices_new[3] * card_quantity
-            total_card_quantity += card_quantity
 
             price_yaml_generator(card, data_prices_new[0], 'sorted_pricing/min_prices.yaml')
             price_yaml_generator(card, data_prices_new[1], 'sorted_pricing/max_prices.yaml')
@@ -102,7 +107,36 @@ def scrape_website(card_data_yaml, list_name, browser):
             file_path = output_to_txt(card, my_table, card_quantity, condition_edition, list_name, data_prices_new[4])
         except Exception as e:
             output_to_txt_console('Error, Skipped:      {} ({}: {})'.format(card, type(e).__name__, e))
+            return
+
+        # Totals are added only after the card was written, so they always match the listing file.
+        min_price_total += data_prices_new[0] * card_quantity
+        max_price_total += data_prices_new[1] * card_quantity
+        mean_price_total += data_prices_new[2] * card_quantity
+        median_price_total += data_prices_new[3] * card_quantity
+        total_card_quantity += card_quantity
+
+    # First pass: cards that come back empty are deferred, since it's often just a slow page load.
+    retry_cards = []
+    for card in card_data_yaml:
+        data_prices_new, problem = scrape_card(browser, card, card_data_yaml[card])
+        if problem:
+            retry_cards.append(card)
             continue
+        record_card(card, data_prices_new)
+
+    # Retry pass: try each deferred card once more. Whatever comes back now is final.
+    if retry_cards:
+        print('Retrying {} card(s) that came back empty...'.format(len(retry_cards)))
+        time.sleep(10)  # Short cool-down in case TCGplayer was throttling.
+        for card in retry_cards:
+            data_prices_new, problem = scrape_card(browser, card, card_data_yaml[card])
+            if problem:
+                output_to_txt_console(problem)
+            else:
+                output_to_txt_console('Recovered on Retry:  {}'.format(card))
+            if data_prices_new is not None:
+                record_card(card, data_prices_new)
 
     output_to_txt_console('Sum of Min Listed: ${:,.2f}'.format(min_price_total))
     output_to_txt_console('Sum of Max Listed: ${:,.2f}'.format(max_price_total))
