@@ -1,24 +1,16 @@
-No Listing Section:  Necro Gardna Ultimate 1st
-Missing Data for:    Necro Gardna Ultimate 1st
-Missing Data for:    Battle Fader UTR 1st
-No Listing Section:  Glow Up Bulb Ultimate 2 EN
-Missing Data for:    Glow Up Bulb Ultimate 2 EN
-No Listing Section:  Archlord Kristya 1st
-Missing Data for:    Archlord Kristya 1st
-Timeout No Results for: Goblin Zombie Secret 1st
+Recovered on Retry:  Necro Gardna Ultimate 1st
+Recovered on Retry:  Destiny Hero Dasher UTR 1st
 Missing Data for:    Chaos Sorcerer Ultra TU
-No Listing Section:  Burial from a Different Dimension
-Missing Data for:    Burial from a Different Dimension
-No Listing Section:  Solemn Warning Ultimate 1st
-Missing Data for:    Solemn Warning Ultimate 1st
+Recovered on Retry:  Lumina Lightsworn Summoner Super CP
 Missing Data for:    Starlight Road Scr
+Recovered on Retry:  Royal Oppression Rare LOD 1st
 Missing Data for:    Ally of Justice Catastor DTP1
 Missing Data for:    Blue-Eyes White Dragon DDS
 Missing Data for:    Dark Magician DDS
-Sum of Min Listed: $105,120.00
-Sum of Max Listed: $130,567.00
-Sum of Mean Listed: $114,709.50
-Sum of Median Listed: $112,734.75
+Sum of Min Listed: $108,639.00
+Sum of Max Listed: $135,014.00
+Sum of Mean Listed: $118,543.50
+Sum of Median Listed: $116,432.75
 
 Stardust Dragon Ghost 1st [3] - Lightly Played 1st <2>
 +------+------+------+--------+
@@ -118,13 +110,6 @@ Celestia Lightsworn Angel Ultimate 1st [6] - Near Mint 1st <5>
 | 188 | 299 | 212  |  189   |
 +-----+-----+------+--------+
 
-Necro Gardna Ultimate 1st [6] - Near Mint 1st <0>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
-+-----+-----+------+--------+
-
 Zombie Master Ultimate 1st [3] - Near Mint 1st <1>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
@@ -144,13 +129,6 @@ Destiny Hero Diamond Dude Ultimate 1st [4] - Near Mint 1st <3>
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
 |  73 |  75 |  74  |   75   |
-+-----+-----+------+--------+
-
-Destiny Hero Dasher UTR 1st [1] - Near Mint 1st <6>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  75 | 129 |  85  |  76.5  |
 +-----+-----+------+--------+
 
 D.D. Crow Ultimate 1st [1] - Near Mint 1st <4>
@@ -209,18 +187,18 @@ Tsukuyomi Ultimate [1] - Near Mint <9>
 | 165 | 299 | 197  |  168   |
 +-----+-----+------+--------+
 
-Battle Fader UTR 1st [2] - Near Mint 1st <0>
+Battle Fader UTR 1st [2] - Near Mint 1st <7>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
+| 228 | 300 | 252  |  238   |
 +-----+-----+------+--------+
 
-Glow Up Bulb Ultimate 2 EN [2] - Near Mint 1st <0>
+Glow Up Bulb Ultimate 2 EN [2] - Near Mint 1st <16>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
+|  39 |  73 |  43  |  40.0  |
 +-----+-----+------+--------+
 
 Cyber Dragon Ultimate 1st [3] - Moderately Played 1st <4>
@@ -279,18 +257,18 @@ Judgment Dragon Secret 1st [3] - Near Mint 1st <2>
 | 374 | 399 | 386  | 386.5  |
 +-----+-----+------+--------+
 
-Archlord Kristya 1st [1] - Near Mint 1st <0>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
-+-----+-----+------+--------+
+Archlord Kristya 1st [1] - Near Mint 1st <2>
++------+------+------+--------+
+| Min  | Max  | Mean | Median |
++------+------+------+--------+
+| 1000 | 1149 | 1074 | 1074.5 |
++------+------+------+--------+
 
-Archlord Kristya Unlimited [2] - Near Mint Unlimited <1>
+Archlord Kristya Unlimited [2] - Near Mint Unlimited <5>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-| 158 | 158 | 158  |  158   |
+| 158 | 214 | 187  |  188   |
 +-----+-----+------+--------+
 
 Jinzo Secret PSV 1st [1] - Near Mint 1st <2>
@@ -307,11 +285,18 @@ Dark Grepher Secret 1st [2] - Near Mint 1st <4>
 | 369 | 445 | 390  | 373.0  |
 +-----+-----+------+--------+
 
-Mezuki Secret [3] - Near Mint Unlimited <1>
+Goblin Zombie Secret 1st [3] - Near Mint 1st <2>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-| 141 | 141 | 141  |  141   |
+| 298 | 298 | 298  | 298.0  |
++-----+-----+------+--------+
+
+Mezuki Secret [3] - Near Mint Unlimited <5>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+| 100 | 151 | 118  |  101   |
 +-----+-----+------+--------+
 
 Rescue Rabbit Secret 1st [6] - Near Mint 1st <14>
@@ -356,13 +341,6 @@ Ehren Lightsworn Monk Secret 1st [1] - Near Mint 1st <3>
 | 119 | 179 | 159  |  179   |
 +-----+-----+------+--------+
 
-Chaos Sorcerer Ultra TU [4] - Near Mint <0>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
-+-----+-----+------+--------+
-
 Black Luster Soldier Envoy of the Beginning Ultra 1st [2] - Near Mint 1st <3>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
@@ -377,11 +355,11 @@ Dark Magician of Chaos DMOC 1st [1] - Near Mint 1st <4>
 | 225 | 269 | 253  | 259.0  |
 +-----+-----+------+--------+
 
-Doomcaliber Knight TU [2] - Near Mint Unlimited <3>
+Doomcaliber Knight TU [2] - Near Mint Unlimited <1>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-|  54 |  80 |  66  |   64   |
+|  64 |  64 |  64  |   64   |
 +-----+-----+------+--------+
 
 Destiny Hero Malicious 1st [6] - Near Mint 1st <6>
@@ -424,13 +402,6 @@ Magician of Faith cp2 [3] - Near Mint <6>
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
 | 305 | 389 | 336  | 324.0  |
-+-----+-----+------+--------+
-
-Lumina Lightsworn Summoner Super CP [6] - Near Mint Unlimited <1>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-| 499 | 499 | 499  |  499   |
 +-----+-----+------+--------+
 
 Lonefire Blossom Super CP [2] - Near Mint Unlimited <3>
@@ -615,11 +586,11 @@ Enemy Controller AST 1st [2] - Near Mint 1st <6>
 |  50 |  75 |  58  |  51.0  |
 +-----+-----+------+--------+
 
-Burial from a Different Dimension [3] - Near Mint 1st <0>
+Burial from a Different Dimension [3] - Near Mint 1st <12>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
+|  32 |  60 |  39  |  35.5  |
 +-----+-----+------+--------+
 
 Gold Sarcophagus GLD2 2009 [2] - Near Mint Limited <4>
@@ -706,11 +677,11 @@ Confiscation MRL 1st [1] - Near Mint 1st <6>
 |  34 |  48 |  36  |  34.0  |
 +-----+-----+------+--------+
 
-Smashing Ground Super CP [2] - Near Mint Unlimited <2>
+Smashing Ground Super CP [2] - Near Mint Unlimited <1>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-| 462 | 499 | 480  | 480.5  |
+| 132 | 132 | 132  |  132   |
 +-----+-----+------+--------+
 
 Card of Safe Return 1st [2] - Near Mint 1st <8>
@@ -734,11 +705,11 @@ Phoenix Wing Wind Blast Ultimate 1st LP [2] - Lightly Played 1st <2>
 | 149 | 149 | 149  | 149.0  |
 +-----+-----+------+--------+
 
-Solemn Warning Ultimate 1st [4] - Near Mint 1st <0>
+Solemn Warning Ultimate 1st [4] - Near Mint 1st <4>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
+| 189 | 245 | 208  | 199.5  |
 +-----+-----+------+--------+
 
 Ring of Destruction Secret 1st [1] - Near Mint 1st Edition <9>
@@ -746,13 +717,6 @@ Ring of Destruction Secret 1st [1] - Near Mint 1st Edition <9>
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
 |  46 | 100 |  67  |   55   |
-+-----+-----+------+--------+
-
-Starlight Road Scr [2] - Near Mint Limited <0>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
 +-----+-----+------+--------+
 
 Call of the Haunted 1st [1] - Near Mint 1st <2>
@@ -825,13 +789,6 @@ Mind Crush CP08 Super [1] - Near Mint <3>
 |  93 |  95 |  94  |   95   |
 +-----+-----+------+--------+
 
-Royal Oppression Rare LOD 1st [4] - Near Mint 1st <4>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  19 |  34 |  24  |  22.0  |
-+-----+-----+------+--------+
-
 Return from the Different Dimension DPKB Super [3] - Near Mint 1st <2>
 +-----+-----+------+--------+
 | Min | Max | Mean | Median |
@@ -900,13 +857,6 @@ Scrap Dragon Ultimate 1st [3] - Near Mint 1st <7>
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
 |  69 |  79 |  73  |   72   |
-+-----+-----+------+--------+
-
-Ally of Justice Catastor DTP1 [1] - Near Mint Limited <0>
-+-----+-----+------+--------+
-| Min | Max | Mean | Median |
-+-----+-----+------+--------+
-|  0  |  0  |  0   |   0    |
 +-----+-----+------+--------+
 
 Ally of Justice Catastor Ultimate [2] - Near Mint <7>
@@ -1110,6 +1060,55 @@ Buster Blade Ultra 1st [1] - Near Mint 1st <6>
 | Min | Max | Mean | Median |
 +-----+-----+------+--------+
 | 107 | 218 | 140  | 129.5  |
++-----+-----+------+--------+
+
+Necro Gardna Ultimate 1st [6] - Near Mint 1st <6>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+| 167 | 187 | 173  | 171.0  |
++-----+-----+------+--------+
+
+Destiny Hero Dasher UTR 1st [1] - Near Mint 1st <6>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+|  75 | 129 |  85  |  76.5  |
++-----+-----+------+--------+
+
+Chaos Sorcerer Ultra TU [4] - Near Mint <0>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+|  0  |  0  |  0   |   0    |
++-----+-----+------+--------+
+
+Lumina Lightsworn Summoner Super CP [6] - Near Mint Unlimited <1>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+| 499 | 499 | 499  |  499   |
++-----+-----+------+--------+
+
+Starlight Road Scr [2] - Near Mint Limited <0>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+|  0  |  0  |  0   |   0    |
++-----+-----+------+--------+
+
+Royal Oppression Rare LOD 1st [4] - Near Mint 1st <4>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+|  19 |  34 |  24  |  22.0  |
++-----+-----+------+--------+
+
+Ally of Justice Catastor DTP1 [1] - Near Mint Limited <0>
++-----+-----+------+--------+
+| Min | Max | Mean | Median |
++-----+-----+------+--------+
+|  0  |  0  |  0   |   0    |
 +-----+-----+------+--------+
 
 Blue-Eyes White Dragon DDS [1] - Lightly Played Limited <0>
